@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Audio & output
+audio.wav
+hasil.txt
+
+# Whisper cache (besar)
+.whisper/
+
+# Virtual env
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
